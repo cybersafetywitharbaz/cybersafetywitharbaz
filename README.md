@@ -12,14 +12,14 @@ I am building practical cyber security skills, one lab at a time — and documen
 - **Cisco Networking Basics** (Nov 2026)
 - **Cisco Introduction to Cybersecurity** (Sep 2026)
 
-**Currently enrolled (free, self-paced):** Endpoint Security, Python Essentials 1, Linux Essentials, The Cybersecurity Landscape.
+**Currently enrolled (free, self-paced):** Linux Essentials, The Cybersecurity Landscape.
 
 ## 🧪 Hands-on Labs
 
-- **PortSwigger Web Security Academy — 62 / 272 labs solved** (SQL Injection 15/18, XSS 29/30, Business Logic 11/12, and counting)
+- **PortSwigger Web Security Academy — 243 / 274 labs solved** (SQL Injection 15/18, XSS 29/30, Business Logic 12/12, and counting)
   - Every solved lab has a full write-up in [`cyber-safety-with-arbaz/labs/`](https://github.com/cybersafetywitharbaz/cyber-safety-with-arbaz/tree/main/labs)
-- **TryHackMe — 39 rooms completed** (Level 34)
-- **Hack The Box Academy — 8 / 413 modules** (Level 12)
+- **TryHackMe — 54 rooms completed** (Level 45)
+- **Hack The Box Academy — 10 / 413 modules** (Level 12)
 
 ## 📺 Cyber Safety with Arbaz
 
