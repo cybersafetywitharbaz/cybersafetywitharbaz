@@ -1,18 +1,8 @@
 # Hi, I'm Arbaz Ahmed Naveed 👋
 
-**Cybersecurity Learner | Ethical Hacking | Bug Bounty | SOC Analyst Path**
+**SOC Analyst Intern | Cybersecurity Student | Jr Penetration Tester Path @TryHackMe | PortSwigger · Splunk · Burp Suite · Python | Cisco & IBM Certified**
 
-I am building practical cyber security skills, one lab at a time — and documenting everything here in public.
-
-## 🎓 Certifications & Courses
-
-- **Cisco Ethical Hacker** — Final Exam 98% (Nov 2026)
-- **Cisco Network Defense** — Final Exam 94% (Nov 2026)
-- **Cisco Junior Cybersecurity Analyst Career Path** (Nov 2026)
-- **Cisco Networking Basics** (Nov 2026)
-- **Cisco Introduction to Cybersecurity** (Sep 2026)
-
-**Currently enrolled (free, self-paced):** Linux Essentials, The Cybersecurity Landscape.
+I'm a cybersecurity student and SOC Analyst Intern building hands-on offensive and defensive skills through labs, not just courses. I've solved 243 of 274 PortSwigger Web Security Academy labs and completed 54 TryHackMe rooms, including SOC and threat-intelligence paths, with practical work in Splunk, Burp Suite, Nmap and Python. I train as a SOC Analyst through internships with Ezitech, TechBiz Academy and CodeAlpha, and I'm looking for cybersecurity internships and junior SOC / penetration-testing roles where I can apply this training to protect real systems.
 
 ## 🧪 Hands-on Labs
 
@@ -20,6 +10,32 @@ I am building practical cyber security skills, one lab at a time — and documen
   - Every solved lab has a full write-up in [`cyber-safety-with-arbaz/labs/`](https://github.com/cybersafetywitharbaz/cyber-safety-with-arbaz/tree/main/labs)
 - **TryHackMe — 54 rooms completed** (Level 45)
 - **Hack The Box Academy — 10 / 413 modules** (Level 12)
+- **SOCSimulator — 985 XP** (20 operations, LVL03 Gatekeeper)
+- **OverTheWire Bandit — 28 / 34 levels**
+
+## 🎓 Certifications
+
+- **Cisco Ethical Hacker** — Final Exam 98% (Nov 2026)
+- **Cisco Network Defense** — Final Exam 94% (Nov 2026)
+- **Cisco Junior Cybersecurity Analyst Career Path** (Nov 2026)
+- **Cisco Endpoint Security** — Final Exam 89% (Nov 2026)
+- **Cisco Python Essentials 1 & 2** — 89% / 93% (Nov 2026)
+- **Cisco Cyber Threat Management** — Final Exam 93% (Dec 2026)
+- **Cisco Digital Safety and Security Awareness** (Dec 2026)
+- **IBM SkillsBuild Cybersecurity Fundamentals** (Nov 2026)
+- **Saylor Academy — Introduction to Cryptography and Network Security** (Dec 2026)
+- **EC-Council CodeRed — Make In-house Hacking and Pentesting Lab** (Dec 2026)
+- **Science of Apps — Penetration Testing** — Passed with Distinction, 25/25 (Dec 2026)
+- **HubSpot Content Marketing Certification** (Dec 2026)
+
+**Currently learning:** Linux Essentials, The Cybersecurity Landscape (Cisco NetAcad, free, self-paced).
+
+## 💼 Internships
+
+- **CodeAlpha Cyber Security Internship** — 10 Dec 2026 – 10 Jan 2027 (Network Sniffer, Phishing Awareness Training, Secure Coding Review)
+- **Ezitech SOC Analyst Internship** — Trial 2–9 Dec 2026, all 3 tasks accepted 100/100
+- **TechBiz Academy SOC Analyst + Ethical Hacking Internships** — Batch B-505, from 15 Dec 2026
+- **EDWartens Cybersecurity (IT and OT) Internship** — Weeks 1–4 complete (97%)
 
 ## 📺 Cyber Safety with Arbaz
 
