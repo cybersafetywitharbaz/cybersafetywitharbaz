@@ -2,16 +2,16 @@
 
 **SOC Analyst Intern | Cybersecurity Student | Jr Penetration Tester Path @TryHackMe | PortSwigger · Splunk · Burp Suite · Python | Cisco & IBM Certified**
 
-I'm a cybersecurity student and SOC Analyst Intern building hands-on offensive and defensive skills through labs, not just courses. I've solved 243 of 274 PortSwigger Web Security Academy labs and completed 54 TryHackMe rooms, including SOC and threat-intelligence paths, with practical work in Splunk, Burp Suite, Nmap and Python. I train as a SOC Analyst through internships with Ezitech, TechBiz Academy and CodeAlpha, and I'm looking for cybersecurity internships and junior SOC / penetration-testing roles where I can apply this training to protect real systems.
+I'm a cybersecurity student and SOC Analyst Intern building hands-on offensive and defensive skills through labs, not just courses. I've solved 243 of 274 PortSwigger Web Security Academy labs and completed 55 TryHackMe rooms, including SOC and threat-intelligence paths, with practical work in Splunk, Burp Suite, Nmap and Python. I train as a SOC Analyst through internships with Ezitech, TechBiz Academy and CodeAlpha, and I'm looking for cybersecurity internships and junior SOC / penetration-testing roles where I can apply this training to protect real systems.
 
 ## 🧪 Hands-on Labs
 
 - **PortSwigger Web Security Academy — 243 / 274 labs solved** (SQL Injection 15/18, XSS 29/30, Business Logic 12/12, and counting)
   - Every solved lab has a full write-up in [`cyber-safety-with-arbaz/labs/`](https://github.com/cybersafetywitharbaz/cyber-safety-with-arbaz/tree/main/labs)
-- **TryHackMe — 54 rooms completed** (Level 45)
+- **TryHackMe — 55 rooms completed** (Level 45)
 - **Hack The Box Academy — 10 / 413 modules** (Level 12)
 - **SOCSimulator — 985 XP** (20 operations, LVL03 Gatekeeper)
-- **OverTheWire Bandit — 28 / 34 levels**
+- **OverTheWire Bandit — 34 / 34 levels**
 
 ## 🎓 Certifications
 
