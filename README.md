@@ -29,7 +29,7 @@ I'm a cybersecurity student and SOC Analyst Intern building hands-on offensive a
 - **Science of Apps — Penetration Testing** — Passed with Distinction, 25/25 (Dec 2026)
 - **HubSpot Content Marketing Certification** (Dec 2026)
 - **Fortinet NSE 1 Certified in Cybersecurity** (Dec 2026)
-- **Fortinet NSE 2 (Introduction to Next Generation Firewall)** — enrolled Dec 2026, in progress
+- **Fortinet NSE 2 Certified in Cybersecurity** (11 Dec 2026, final exam 100%)
 - **Mindluster — Cybersecurity and cyber attacks for CPA exam** (Dec 2026, Cert No. a16fe073)
 - **Alison — Professional Ethical Hacker**, 84% (Jun 2026)
 
