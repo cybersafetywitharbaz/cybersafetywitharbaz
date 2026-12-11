@@ -8,10 +8,11 @@ I'm a cybersecurity student and SOC Analyst Intern building hands-on offensive a
 
 - **PortSwigger Web Security Academy — 243 / 274 labs solved** (SQL Injection 15/18, XSS 29/30, Business Logic 12/12, and counting)
   - Every solved lab has a full write-up in [`cyber-safety-with-arbaz/labs/`](https://github.com/cybersafetywitharbaz/cyber-safety-with-arbaz/tree/main/labs)
-- **TryHackMe — 55 rooms completed** (Level 45)
-- **Hack The Box Academy — 10 / 413 modules** (Level 12)
+- **TryHackMe — 55 rooms completed** (Level 46, Top 8%, 1,590 points) — Advent of Cyber 2026: Days 1–10 complete (10/24 rooms)
+- **Hack The Box Academy — 10 / 413 modules** (Beginner Level 15, 259/407 XP — Meow and Fawn solved)
 - **SOCSimulator — 985 XP** (20 operations, LVL03 Gatekeeper)
 - **OverTheWire Bandit — 34 / 34 levels**
+- **OverTheWire Natas — levels 0–16 solved** (write-ups in cyber-safety-with-arbaz/labs/)
 
 ## 🎓 Certifications
 
@@ -27,6 +28,10 @@ I'm a cybersecurity student and SOC Analyst Intern building hands-on offensive a
 - **EC-Council CodeRed — Make In-house Hacking and Pentesting Lab** (Dec 2026)
 - **Science of Apps — Penetration Testing** — Passed with Distinction, 25/25 (Dec 2026)
 - **HubSpot Content Marketing Certification** (Dec 2026)
+- **Fortinet NSE 1 Certified in Cybersecurity** (Dec 2026)
+- **Fortinet NSE 2 (Introduction to Next Generation Firewall)** — enrolled Dec 2026, in progress
+- **Mindluster — Cybersecurity and cyber attacks for CPA exam** (Dec 2026, Cert No. a16fe073)
+- **Alison — Professional Ethical Hacker**, 84% (Jun 2026)
 
 **Currently learning:** Linux Essentials, The Cybersecurity Landscape (Cisco NetAcad, free, self-paced).
 
@@ -42,7 +47,6 @@ I'm a cybersecurity student and SOC Analyst Intern building hands-on offensive a
 I make cyber security awareness videos in Urdu — scams, OTP fraud, deepfakes, session hijacking, mobile security.
 
 - YouTube: https://youtube.com/@cybersafearbaz
-- Instagram: https://www.instagram.com/cybersafetywitharbaz
 - Facebook: Cyber Safety with Arbaz
 - LinkedIn: https://www.linkedin.com/in/arbaz-ahmed-naveed-533699381
 
