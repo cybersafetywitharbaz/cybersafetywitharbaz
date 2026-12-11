@@ -2,11 +2,11 @@
 
 **Cybersecurity Professional | SOC Operations • Threat Detection • Web Security | Fortinet NSE 1 & NSE 2 Certified | PortSwigger · Splunk · Burp Suite · Python**
 
-I'm a cybersecurity professional with 21 certifications and hands-on offensive and defensive skills built through labs, not just courses. I've solved 243 of 274 PortSwigger Web Security Academy labs and completed 55 TryHackMe rooms, including SOC and threat-intelligence paths, with practical work in Splunk, Burp Suite, Nmap and Python. I work in SOC operations through internships with Ezitech, TechBiz Academy and CodeAlpha, and I'm looking for junior SOC analyst / penetration-testing roles where I can apply this experience to protect real systems.
+I'm a cybersecurity professional with 21 certifications and hands-on offensive and defensive skills built through labs, not just courses. I've solved 245 of 279 PortSwigger Web Security Academy labs and completed 55 TryHackMe rooms, including SOC and threat-intelligence paths, with practical work in Splunk, Burp Suite, Nmap and Python. I work in SOC operations through internships with Ezitech, TechBiz Academy and CodeAlpha, and I'm looking for junior SOC analyst / penetration-testing roles where I can apply this experience to protect real systems.
 
 ## 🧪 Hands-on Labs
 
-- **PortSwigger Web Security Academy — 243 / 274 labs solved** (SQL Injection 15/18, XSS 29/30, Business Logic 12/12, and counting)
+- **PortSwigger Web Security Academy — 245 / 279 labs solved** (SQL Injection 15/18, XSS 29/30, Business Logic 12/12, and counting)
   - Every solved lab has a full write-up in [`cyber-safety-with-arbaz/labs/`](https://github.com/cybersafetywitharbaz/cyber-safety-with-arbaz/tree/main/labs)
 - **TryHackMe — 55 rooms completed** (Level 46, Top 8%, 1,590 points) — Advent of Cyber 2026: Days 1–10 complete (10/24 rooms)
 - **Hack The Box Academy — 10 / 413 modules** (Beginner Level 15, 259/407 XP — Meow and Fawn solved)
