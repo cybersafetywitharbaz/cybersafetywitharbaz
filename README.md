@@ -8,8 +8,8 @@ I'm a cybersecurity professional with 23 certifications and hands-on offensive a
 
 - **PortSwigger Web Security Academy — 257 / 279 labs solved** (SQL Injection 15/18, XSS 29/30, Business Logic 12/12, and counting)
   - Every solved lab has a full write-up in [`cyber-safety-with-arbaz/labs/`](https://github.com/cybersafetywitharbaz/cyber-safety-with-arbaz/tree/main/labs)
-- **TryHackMe — 55 rooms completed** (Level 46, Top 8%, 1,590 points) — Advent of Cyber 2026: Days 1–10 complete (10/24 rooms)
-- **Hack The Box Academy — 10 / 413 modules** (Beginner Level 15, 259/407 XP — Meow and Fawn solved)
+- **TryHackMe — 55 rooms completed** (Level 46, Top 8%, 1,590 points) — Advent of Cyber 2026: Days 1–12 complete (12/24 rooms)
+- **Hack The Box Academy — 10 / 413 modules** (Beginner Level 15, 259/407 XP — Meow and Fawn solved, Dancing 88%)
 - **SOCSimulator — 985 XP** (20 operations, LVL03 Gatekeeper)
 - **OverTheWire Bandit — 34 / 34 levels**
 - **OverTheWire Natas — levels 0–16 solved** (write-ups in cyber-safety-with-arbaz/labs/)
