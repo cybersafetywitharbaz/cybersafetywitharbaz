@@ -1,52 +1,43 @@
 # Hi, I'm Arbaz Ahmed Naveed 👋
 
-**Cybersecurity Professional | SOC Operations • Threat Detection • Web Security | Fortinet NSE 1 & NSE 2 Certified | PortSwigger · Splunk · Burp Suite · Python**
+**Cybersecurity Professional | SOC Operations | Threat Detection | Web Security | Fortinet NSE 1 & NSE 2 Certified**
 
-I'm a cybersecurity professional with 23 certifications and hands-on offensive and defensive skills built through labs, not just courses. I've solved 257 of 279 PortSwigger Web Security Academy labs and completed 55 TryHackMe rooms, including SOC and threat-intelligence paths, with practical work in Splunk, Burp Suite, Nmap and Python. I work in SOC operations through internships with Ezitech, TechBiz Academy and CodeAlpha, and I'm looking for junior SOC analyst / penetration-testing roles where I can apply this experience to protect real systems.
+I am building practical cyber security skills, one lab at a time — and documenting everything here in public.
 
-## 🧪 Hands-on Labs
-
-- **PortSwigger Web Security Academy — 257 / 279 labs solved** (SQL Injection 15/18, XSS 29/30, Business Logic 12/12, and counting)
-  - Every solved lab has a full write-up in [`cyber-safety-with-arbaz/labs/`](https://github.com/cybersafetywitharbaz/cyber-safety-with-arbaz/tree/main/labs)
-- **TryHackMe — 55 rooms completed** (Level 46, Top 8%, 1,590 points) — Advent of Cyber 2026: Days 1–13 complete (13/24 rooms)
-- **Hack The Box Academy — 10 / 413 modules** (Beginner Level 15, 259/407 XP — Meow and Fawn solved, Dancing 88%)
-- **SOCSimulator — 985 XP** (20 operations, LVL03 Gatekeeper)
-- **OverTheWire Bandit — 34 / 34 levels**
-- **OverTheWire Natas — levels 0–16 solved** (write-ups in cyber-safety-with-arbaz/labs/)
-
-## 🎓 Certifications
+## 🎓 Certifications & Courses
 
 - **Cisco Ethical Hacker** — Final Exam 98% (Nov 2026)
 - **Cisco Network Defense** — Final Exam 94% (Nov 2026)
 - **Cisco Junior Cybersecurity Analyst Career Path** (Nov 2026)
-- **Cisco Endpoint Security** — Final Exam 89% (Nov 2026)
-- **Cisco Python Essentials 1 & 2** — 89% / 93% (Nov 2026)
-- **Cisco Cyber Threat Management** — Final Exam 93% (Dec 2026)
-- **Cisco Digital Safety and Security Awareness** (Dec 2026)
-- **IBM SkillsBuild Cybersecurity Fundamentals** (Nov 2026)
-- **Saylor Academy — Introduction to Cryptography and Network Security** (Dec 2026)
-- **EC-Council CodeRed — Make In-house Hacking and Pentesting Lab** (Dec 2026)
-- **Science of Apps — Penetration Testing** — Passed with Distinction, 25/25 (Dec 2026)
-- **HubSpot Content Marketing Certification** (Dec 2026)
-- **Fortinet NSE 1 Certified in Cybersecurity** (Dec 2026)
-- **Fortinet NSE 2 Certified in Cybersecurity** (11 Dec 2026, final exam 100%)
-- **Mindluster — Cybersecurity and cyber attacks for CPA exam** (Dec 2026, Cert No. a16fe073)
-- **Alison — Professional Ethical Hacker**, 84% (Jun 2026)
+- **Cisco Networking Basics** (Nov 2026)
+- **Cisco Introduction to Cybersecurity** (Sep 2026)
+- **Cisco Endpoint Security** — Final Exam 89%, class grade 91% (Nov 2026)
+- **Cisco Python Essentials 1** — Final Exam 89%, class grade 97.8% (Nov 2026)
+- **Cisco Python Essentials 2** — Final Exam 93% (Nov 2026)
+- **Cisco Introduction to Splunk** — Final Quiz 93% (Dec 2026)
+- **Cisco Cyber Threat Management** — Final Exam 93%, overall 89.67%; certificate CLAIMED 6 Dec 2026, Credential ID c7f98eb2-654e-4029-8db3-26d2eeff9292
+- **Cisco Data and Tools for Defense Analysts, Security Operations and the Defense Analyst, SOC Essentials: Threat Hunting, SOC Essentials: Investigating with Splunk** — all completed 6 Dec 2026, Final Quiz 100% each (certificate/badge not issued yet)
+- **Saylor CS260 Introduction to Cryptography and Network Security** — certificate earned 5 Dec 2026, final exam 92.5%, Certificate ID 3404279845AN
+- **EC-Council CodeRed — Make In-house Hacking and Pentesting Lab** — Certificate of Achievement No. 548457, issued 5 Dec 2026
+- **EC-Council CodeRed — Library CTF** — Certificate of Achievement No. 527, 1 CPE, 6 Dec 2026
 
-**Currently learning:** Linux Essentials, The Cybersecurity Landscape (Cisco NetAcad, free, self-paced).
+**Currently enrolled (free, self-paced):** Linux Essentials, The Cybersecurity Landscape, The Art of Investigation. **EC-Council CodeRed (free entitlements)** — 7/15 labs and 7/15 CTFs complete as of 6 Dec 2026.
 
-## 💼 Internships
+**Internships:** CodeAlpha Cyber Security Internship — SELECTED 6 Dec 2026, 10 Dec 2026 – 10 Jan 2027. EDWartens Cybersecurity (IT and OT) Internship (Virtual) — enrolled 6 Dec 2026, Intern ID WL-INT-2026-03307, 6 Dec 2026 – 2 Jan 2027 (free virtual internship, online training, not employment, no stipend). Ezitech SOC Analyst Internship — trial started 2 Dec 2026, all 3 trial tasks accepted 100/100.
 
-- **CodeAlpha Cyber Security Internship** — 10 Dec 2026 – 10 Jan 2027 (Network Sniffer, Phishing Awareness Training, Secure Coding Review)
-- **Ezitech SOC Analyst Internship** — Trial 2–9 Dec 2026, all 3 tasks accepted 100/100
-- **TechBiz Academy SOC Analyst + Ethical Hacking Internships** — Batch B-505, from 15 Dec 2026
-- **EDWartens Cybersecurity (IT and OT) Internship** — Weeks 1–4 complete (97%)
+## 🧪 Hands-on Labs
+
+- **PortSwigger Web Security Academy — 239 / 274 labs solved** (SQL Injection 15/18, XSS 29/30, Business Logic 12/12, and counting)
+  - Every solved lab has a full write-up in [`cyber-safety-with-arbaz/labs/`](https://github.com/cybersafetywitharbaz/cyber-safety-with-arbaz/tree/main/labs)
+- **TryHackMe — 48 rooms completed** (Level 7 Adept) — Advent of Cyber 2026 Days 1–6 complete (Day 6 "hLLM Alone" 100%, 48 points, flag THM{lighthouse_secured!}, 6 of 24 rooms, 5-day streak, 618 points total)
+- **Hack The Box Academy — 10 / 413 modules** (Level 14)
 
 ## 📺 Cyber Safety with Arbaz
 
 I make cyber security awareness videos in Urdu — scams, OTP fraud, deepfakes, session hijacking, mobile security.
 
 - YouTube: https://youtube.com/@cybersafearbaz
+- Instagram: https://www.instagram.com/cybersafetywitharbaz
 - Facebook: Cyber Safety with Arbaz
 - LinkedIn: https://www.linkedin.com/in/arbaz-ahmed-naveed-533699381
 
