@@ -27,10 +27,10 @@ I am building practical cyber security skills, one lab at a time — and documen
 
 ## 🧪 Hands-on Labs
 
-- **PortSwigger Web Security Academy — 259 / 279 labs solved (92%)** (SQL Injection 15/18, XSS 29/30, Business Logic 12/12, and counting)
+- **PortSwigger Web Security Academy — 264 / 279 labs solved (94%)** (SQL Injection 15/18, XSS 29/30, Business Logic 12/12, and counting)
   - Every solved lab has a full write-up in [`cyber-safety-with-arbaz/labs/`](https://github.com/cybersafetywitharbaz/cyber-safety-with-arbaz/tree/main/labs)
 - **TryHackMe — Level 47, Top 8%** — Advent of Cyber 2026 Days 1–15 complete (15/24, Day 15 "Who Turned Out the Lights?" 100% on 15 Dec, 14-day streak); Pyramid Of Pain, Report Writing for SOC L2, Security Analyst Intro, SOC L1 Alert Reporting, RootMe and Intro to Logs all 100%
-- **Hack The Box — Beginner Level 15, Academy 10 / 413 modules, Meow and Fawn solved, Dancing 88%
+- **Hackviser — 13 Web Application Security labs completed** · **Hack The Box — Level 15, Academy 10 / 413 modules, Meow and Fawn solved, Dancing 88%
 
 ## 📺 Cyber Safety with Arbaz
 
