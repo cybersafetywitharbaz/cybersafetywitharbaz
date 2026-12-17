@@ -21,7 +21,7 @@ I am building practical cyber security skills, one lab at a time — and documen
 - **EC-Council CodeRed — Make In-house Hacking and Pentesting Lab** — Certificate of Achievement No. 548457, issued 5 Dec 2026
 - **EC-Council CodeRed — Library CTF** — Certificate of Achievement No. 527, 1 CPE, 6 Dec 2026
 
-**Latest (17 Dec 2026):** PortSwigger 264/279; TryHackMe Capability Level 51 (Top 5%), SOC Level 1 path 27% complete, Advent of Cyber 16/24; Hackviser 20/40; Cisco Security Operations and the Defense Analyst 92/100 (16 Dec 2026); 23 certifications; Cisco Networking Devices Modules 5–10 quizzes 100%; Cisco Introduction to IoT final 97%; DigiSkills Batch 05 Quiz 1 10/10 in both AI using Python and Freelancing; Fortinet NSE 1 & NSE 2 certified. **Currently enrolled (free):** DigiSkills, Cisco Networking Devices, Fortinet NSE 3. **EC-Council CodeRed (free entitlements)** — 7/15 labs and 7/15 CTFs complete as of 6 Dec 2026.
+**Latest (17 Dec 2026):** PortSwigger 264/279; TryHackMe Capability Level 52 (Top 5%), SOC Level 1 path 29% complete, Advent of Cyber 16/24; Hackviser 20/40; Cisco Security Operations and the Defense Analyst 92/100 (16 Dec 2026); 23 certifications; Cisco Networking Devices Modules 5–10 quizzes 100%; Cisco Introduction to IoT final 97%; DigiSkills Batch 05 Quiz 1 10/10 in both AI using Python and Freelancing; Fortinet NSE 1 & NSE 2 certified. **Currently enrolled (free):** DigiSkills, Cisco Networking Devices, Fortinet NSE 3. **EC-Council CodeRed (free entitlements)** — 7/15 labs and 7/15 CTFs complete as of 6 Dec 2026.
 
 **Internships:** TechBiz Academy SOC Analyst + Ethical Hacking (Batch B-505, Week 1 Task 1 both submitted 15 Dec 2026, awaiting grading). Zynvex Solutions Cybersecurity Analyst Intern application submitted 15 Dec 2026. CodeAlpha Cyber Security Internship — SELECTED 6 Dec 2026, 10 Dec 2026 – 10 Jan 2027. EDWartens Cybersecurity (IT and OT) Internship (Virtual) — enrolled 6 Dec 2026, Intern ID WL-INT-2026-03307, 6 Dec 2026 – 2 Jan 2027 (free virtual internship, online training, not employment, no stipend). Ezitech SOC Analyst Internship — trial started 2 Dec 2026, all 3 trial tasks accepted 100/100.
 
@@ -29,7 +29,7 @@ I am building practical cyber security skills, one lab at a time — and documen
 
 - **PortSwigger Web Security Academy — 264 / 279 labs solved (94%)** (SQL Injection 15/18, XSS 29/30, Business Logic 12/12, and counting)
   - Every solved lab has a full write-up in [`cyber-safety-with-arbaz/labs/`](https://github.com/cybersafetywitharbaz/cyber-safety-with-arbaz/tree/main/labs)
-- **TryHackMe — Capability Level 51, Top 5%** — SOC Level 1 path 27% complete; Advent of Cyber 2026 Days 1–16 complete (16/24, 16-day streak); Pyramid Of Pain, Report Writing for SOC L2, Security Analyst Intro, SOC L1 Alert Reporting, RootMe and Intro to Logs all 100%
+- **TryHackMe — Capability Level 52, Top 5%** — SOC Level 1 path 29% complete; Advent of Cyber 2026 Days 1–17 complete (16/24, 16-day streak); Pyramid Of Pain, Report Writing for SOC L2, Security Analyst Intro, SOC L1 Alert Reporting, RootMe and Intro to Logs all 100%
 - **Hackviser — 20 / 40 Web Application Security labs completed** · Hack The Box — Level 15, Academy 10 / 413 modules, Meow and Fawn solved, Dancing 88%
 
 ## 📺 Cyber Safety with Arbaz
