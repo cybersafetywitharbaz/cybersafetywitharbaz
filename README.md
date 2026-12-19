@@ -1,54 +1,34 @@
-# Hi, I'm Arbaz Ahmed Naveed 👋
+# Arbaz Ahmed Naveed — Cybersecurity Professional
 
-**Cybersecurity Professional | SOC Operations | Threat Detection | Web Security | Fortinet NSE 1 & NSE 2 Certified**
+**SOC Operations | Web Security | Ethical Hacking | Bug Bounty-style Testing**
 
-I am building practical cyber security skills, one lab at a time — and documenting everything here in public.
+Karachi, Pakistan | Authorized lab work only
 
-## 🎓 Certifications & Courses
+I focus on SOC operations, threat detection and web application security — with clear evidence, severity ratings and practical remediation steps.
 
-- **Cisco Ethical Hacker** — Final Exam 98% (Nov 2026)
-- **Cisco Network Defense** — Final Exam 94% (Nov 2026)
-- **Cisco Junior Cybersecurity Analyst Career Path** (Nov 2026)
-- **Cisco Networking Basics** (Nov 2026)
-- **Cisco Introduction to Cybersecurity** (Sep 2026)
-- **Cisco Endpoint Security** — Final Exam 89%, class grade 91% (Nov 2026)
-- **Cisco Python Essentials 1** — Final Exam 89%, class grade 97.8% (Nov 2026)
-- **Cisco Python Essentials 2** — Final Exam 93% (Nov 2026)
-- **Cisco Introduction to Splunk** — Final Quiz 93% (Dec 2026)
-- **Cisco Cyber Threat Management** — Final Exam 93%, overall 89.67%; certificate CLAIMED 6 Dec 2026, Credential ID c7f98eb2-654e-4029-8db3-26d2eeff9292
-- **Cisco Data and Tools for Defense Analysts, Security Operations and the Defense Analyst, SOC Essentials: Threat Hunting, SOC Essentials: Investigating with Splunk** — all completed 6 Dec 2026, Final Quiz 100% each (certificate/badge not issued yet)
-- **Saylor CS260 Introduction to Cryptography and Network Security** — certificate earned 5 Dec 2026, final exam 92.5%, Certificate ID 3404279845AN
-- **EC-Council CodeRed — Make In-house Hacking and Pentesting Lab** — Certificate of Achievement No. 548457, issued 5 Dec 2026
-- **EC-Council CodeRed — Library CTF** — Certificate of Achievement No. 527, 1 CPE, 6 Dec 2026
+## Verified progress
 
-**Latest (18 Dec 2026):** PortSwigger 264/279; TryHackMe Capability Level 53 (Top 5%), SOC Level 1 path 29% complete, Advent of Cyber 18/24; Hackviser 22/40 (free max); Cisco Security Operations and the Defense Analyst 92/100 (16 Dec 2026); 23 certifications; Cisco Networking Devices Modules 5–10 quizzes 100%; Cisco Introduction to IoT final 97%; DigiSkills Batch 05 Quiz 1 10/10 in both AI using Python and Freelancing; Fortinet NSE 1 & NSE 2 certified. **Currently enrolled (free):** DigiSkills, Cisco Networking Devices, Fortinet NSE 3. **EC-Council CodeRed (free entitlements)** — 7/15 labs and 7/15 CTFs complete as of 6 Dec 2026.
+- **TryHackMe:** Capability Level 53 (Top 5%), 115 rooms complete, SOC Level 1 path 29% complete, Advent of Cyber 2026 Days 1–19 complete (19/24), 18-day streak
+- **PortSwigger Web Security Academy:** 264/279 labs solved (94%)
+- **Hackviser:** 22/40 (free max) Web Application Security labs completed
+- **Cisco Security Operations and the Defense Analyst:** 92/100
+- **Certifications:** 23, including Fortinet NSE 1 & NSE 2 and Cisco Ethical Hacker
 
-**Internships:** TechBiz Academy SOC Analyst + Ethical Hacking (Batch B-505, Task 1 SOC 9/10, EH 7/10; Task 2 both submitted 18 Dec 2026, SOC 7/10, EH 7/10).  Zynvex Solutions Cybersecurity Analyst Intern application submitted 15 Dec 2026. CodeAlpha Cyber Security Internship — SELECTED 6 Dec 2026, 10 Dec 2026 – 10 Jan 2027. EDWartens Cybersecurity (IT and OT) Internship (Virtual) — enrolled 6 Dec 2026, Intern ID WL-INT-2026-03307, 6 Dec 2026 – 2 Jan 2027 (free virtual internship, online training, not employment, no stipend). Ezitech SOC Analyst Internship — trial started 2 Dec 2026, all 3 trial tasks accepted 100/100.
+## What I do
 
-## 🧪 Hands-on Labs
+- SOC alert triage, log analysis and incident reporting (Splunk SIEM, MITRE ATT&CK)
+- Authorized website penetration testing and vulnerability assessment (OWASP Top 10)
+- Bug bounty-style web application security review and responsible disclosure reports
+- Threat detection, phishing analysis and security documentation
 
-- **PortSwigger Web Security Academy — 264 / 279 labs solved (94%)** (SQL Injection 15/18, XSS 29/30, Business Logic 12/12, and counting)
-  - Every solved lab has a full write-up in [`cyber-safety-with-arbaz/labs/`](https://github.com/cybersafetywitharbaz/cyber-safety-with-arbaz/tree/main/labs)
-- **TryHackMe — Capability Level 53, Top 5%** — SOC Level 1 path 29% complete; Advent of Cyber 2026 Days 1–18 complete (18/24, 17-day streak); Pyramid Of Pain, Report Writing for SOC L2, Security Analyst Intro, SOC L1 Alert Reporting, RootMe and Intro to Logs all 100%
-- **Hackviser — 22 / 40 (free max) Web Application Security labs completed** · Hack The Box — Level 15, Academy 10 / 413 modules, Meow and Fawn solved, Dancing 88%
+## Ethics
 
-## 📺 Cyber Safety with Arbaz
+I test only systems I own or have written authorization to test. No unauthorized access, no data theft, no disruption.
 
-I make cyber security awareness videos in Urdu — scams, OTP fraud, deepfakes, session hijacking, mobile security.
+## Contact
 
-- YouTube: https://youtube.com/@cybersafearbaz
-- Instagram: https://www.instagram.com/arbaz46160
-- Facebook: Cyber Safety with Arbaz
 - LinkedIn: https://www.linkedin.com/in/arbaz-ahmed-naveed-533699381
+- TryHackMe: https://tryhackme.com/p/arbazchuahan
+- Email: arbazchuahan@gmail.com
 
-## 💼 Freelancing
-
-- Fiverr: https://www.fiverr.com/saqigraphicdesg
-- Upwork: https://www.upwork.com/freelancers/~0178b512a0dd671156
-- Freelancer: https://www.freelancer.com/u/cyberwitharbaz
-
-## 🛡️ What I do
-
-Cybersecurity awareness guides & checklists, basic website vulnerability checks (SQL injection, XSS, authentication) **in authorized test environments only**, and honest, practical security education.
-
-> All labs and testing here are done only in authorized training environments (PortSwigger Academy, TryHackMe, Hack The Box). No real systems are tested without permission.
+Latest verified: 19 December 2026 — Advent of Cyber 2026 Days 1–19 complete (19/24), TryHackMe Level 53, 115 rooms complete, SOC Level 1 path 29% complete, PortSwigger 264/279, Hackviser 22/40.
