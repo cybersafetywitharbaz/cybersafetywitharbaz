@@ -8,7 +8,7 @@ I focus on SOC operations, threat detection and web application security — wit
 
 ## Verified progress
 
-- **TryHackMe:** Capability Level 53 (Top 5%), 115 rooms complete, SOC Level 1 path 29% complete, Advent of Cyber 2026 Days 1–19 complete (19/24), 18-day streak
+- **TryHackMe:** Capability Level 54 (Top 5%), 119 rooms complete, 10,944 points, SOC Level 1 path 29% complete, Advent of Cyber 2026 Days 1–20 complete (20/24), 19-day streak
 - **PortSwigger Web Security Academy:** 264/279 labs solved (94%)
 - **Hackviser:** 22/40 (free max) Web Application Security labs completed
 - **Cisco Security Operations and the Defense Analyst:** 92/100
@@ -31,7 +31,7 @@ I test only systems I own or have written authorization to test. No unauthorized
 - TryHackMe: https://tryhackme.com/p/arbazchuahan
 - Email: arbazchuahan@gmail.com
 
-Latest verified: 19 December 2026 — Advent of Cyber 2026 Days 1–19 complete (19/24), TryHackMe Level 53, 115 rooms complete, SOC Level 1 path 29% complete, PortSwigger 264/279, Hackviser 22/40.
+Latest verified: 20 December 2026 — Advent of Cyber 2026 Days 1–20 complete (20/24), TryHackMe Level 54, 119 rooms complete, 10,944 points, SOC Level 1 path 29% complete, PortSwigger 264/279, Hackviser 22/40.
 
 - **SOCSimulator:** 1,310 XP, rank #24
 - **TechBiz Academy:** SOC + Ethical Hacking Tasks 1-2 graded (Task 1 SOC 9/10, EH 7/10; Task 2 SOC 7/10, EH 7/10)
