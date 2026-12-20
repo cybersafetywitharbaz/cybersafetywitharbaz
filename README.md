@@ -32,3 +32,9 @@ I test only systems I own or have written authorization to test. No unauthorized
 - Email: arbazchuahan@gmail.com
 
 Latest verified: 19 December 2026 — Advent of Cyber 2026 Days 1–19 complete (19/24), TryHackMe Level 53, 115 rooms complete, SOC Level 1 path 29% complete, PortSwigger 264/279, Hackviser 22/40.
+
+- **SOCSimulator:** 1,310 XP, rank #24
+- **TechBiz Academy:** SOC + Ethical Hacking Tasks 1-2 graded (Task 1 SOC 9/10, EH 7/10; Task 2 SOC 7/10, EH 7/10)
+
+- Fiverr: https://www.fiverr.com/saqigraphicdesg
+- Freelancer: https://www.freelancer.com/u/cyberwitharbaz
