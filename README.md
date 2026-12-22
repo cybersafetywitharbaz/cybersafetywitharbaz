@@ -7,7 +7,7 @@ SOC alert triage, log analysis and incident reporting (Splunk SIEM, MITRE ATT&CK
 ### Verified progress
 
 - **PortSwigger Web Security Academy:** 264/279 labs solved (94%)
-- **TryHackMe:** Capability Level 54 (Top 5%), 124 rooms complete, 11,757 points, SOC Level 1 path 31% complete, Advent of Cyber 2026 Days 1-21 complete (21/24), 21-day streak
+- **TryHackMe:** Capability Level 54 (Top 5%), 125 rooms complete, 11,757 points, SOC Level 1 path 31% complete, Advent of Cyber 2026 Days 1-22 complete (22/24), 21-day streak
 - **Hackviser:** 22/40 labs (free maximum)
 - **Hack The Box:** Level 16, Academy Introduction to Bash Scripting 100% complete
 - **Cisco Networking Academy:** Security Operations and the Defense Analyst — 92/100; 23 certificates
