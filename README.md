@@ -1,25 +1,35 @@
-# Arbaz Ahmed Naveed - Cybersecurity Professional
+# Arbaz Ahmed Naveed — Cybersecurity Professional
 
-**SOC Operations - Threat Detection - Web Security | Fortinet NSE 1 & NSE 2 Certified**
+SOC operations, threat detection and web security. I help teams find and fix security issues before attackers exploit them, with clear evidence, severity ratings and practical remediation steps.
 
-Karachi, Pakistan | arbazchuahan@gmail.com | WhatsApp +92 300 3880752
+## Verified progress
 
-I focus on SOC operations, threat detection and web security: SOC alert triage, log analysis and incident reporting (Splunk SIEM, MITRE ATT&CK), authorized website penetration testing and vulnerability assessment (OWASP Top 10, Burp Suite), web application security review, phishing analysis and security documentation in English and Urdu.
-
-## Current internships
-- **Workora (Torodo by Workora):** Cyber Security Intern, online, Dec 2026-Jan 2027 (Intern ID WKR-DEC26TOJAN27-4514)
-- **Malak Ventures:** Cybersecurity SOC Intern, 21 Dec 2026-18 Jan 2027
-- **EDWartens:** Cybersecurity virtual internship - 97% complete, to 2 Jan 2027
-- **TechBiz Academy:** SOC Analyst + Ethical Hacking internship tracks in progress
-
-## Verified practice
+- **TryHackMe:** Level 54, 125 rooms complete, Advent of Cyber 22/24, SOC Level 1 path 31% complete
 - **PortSwigger Web Security Academy:** 264/279 labs solved
-- **TryHackMe:** Level 54 - 125 rooms complete - SOC Level 1 path 31% - Advent of Cyber 22/24
-- **Hack The Box:** Level 16
-- **Hackviser:** Web Application Security 22/40
-- **Fortinet:** NSE 1 & NSE 2 certified
+- **Hackviser:** 22/40
+- **Hack The Box:** Level 16, Nmap 91.67%
+- **LetsDefend:** SOC Fundamentals 100%, SOC Member badge
+- **Workora:** Cyber Security internship registration confirmed
+- **Fortinet:** NSE 1 & NSE 2
+
+## Focus areas
+
+- SOC alert triage, log analysis and incident reporting (Splunk SIEM, MITRE ATT&CK)
+- Authorized website penetration testing and vulnerability assessment (OWASP Top 10, Burp Suite)
+- Web application security review and responsible disclosure reports
+- Threat detection, phishing analysis and security documentation
+- Cybersecurity awareness content in English and Urdu
 
 ## Tools
+
 Splunk, Burp Suite, Nmap, Wireshark, Linux, MITRE ATT&CK, OWASP
 
-I test only systems I own or have written authorization to test. Open to SOC and cybersecurity roles and authorized security assessment projects.
+## Ethics
+
+I test only systems I own or have written authorization to test.
+
+## Contact
+
+- LinkedIn: https://www.linkedin.com/in/arbaz-ahmed-naveed-533699381
+- Email: arbazchuahan@gmail.com
+- Karachi, Pakistan
