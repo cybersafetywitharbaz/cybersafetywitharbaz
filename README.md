@@ -9,7 +9,7 @@ SOC operations, threat detection and web security. I help teams find and fix sec
 - **TechBiz Academy:** SOC Analyst + Ethical Hacking internship tracks in progress
 
 ## Verified progress
-- **TryHackMe:** Level 54, 127 rooms complete, Advent of Cyber 23/24, SOC Level 1 path 31% complete, Threat Hunting: Foothold room 100% complete (write-up: https://github.com/cybersafetywitharbaz/cyber-safety-with-arbaz/blob/main/labs/tryhackme-threat-hunting-foothold.md)
+- **TryHackMe:** Level 54, 128 rooms complete, Advent of Cyber 24/24 complete, SOC Level 1 path 31% complete, Threat Hunting: Foothold room 100% complete (write-up: https://github.com/cybersafetywitharbaz/cyber-safety-with-arbaz/blob/main/labs/tryhackme-threat-hunting-foothold.md)
 - **PortSwigger Web Security Academy:** 264/279 labs solved
 - **Hackviser:** 22/40
 - **Hack The Box:** Level 16, Nmap 91.67%
