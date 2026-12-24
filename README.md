@@ -3,7 +3,7 @@
 SOC operations, threat detection and web security. I help teams find and fix security issues before attackers exploit them, with clear evidence, severity ratings and practical remediation steps.
 
 ## Current internships
-- **Workora (Torodo by Workora):** Cyber Security Intern, online, Dec 2026-Jan 2027 (Intern ID WKR-DEC26TOJAN27-4514). Task 1 LinkedIn post with offer letter: https://www.linkedin.com/feed/update/urn:li:activity:7541468508333936640/ Task 2 Password Strength Checker submitted (Reviewing): https://github.com/cybersafetywitharbaz/cyber-safety-with-arbaz/tree/main/workora/task2-password-checker
+- **Workora (Torodo by Workora):** Cyber Security Intern, online, Dec 2026-Jan 2027 (Intern ID WKR-DEC26TOJAN27-4514). Task 1 and Task 2 approved 95/100 each. Task 3 Port Status Checker submitted, under review.
 - **Malak Ventures:** Cybersecurity SOC Intern, 21 Dec 2026-18 Jan 2027
 - **EDWartens:** Cybersecurity virtual internship - 97% complete
 - **TechBiz Academy:** SOC Analyst + Ethical Hacking internship tracks in progress
