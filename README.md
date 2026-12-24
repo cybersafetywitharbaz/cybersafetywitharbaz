@@ -22,20 +22,20 @@ SOC operations, threat detection and web security. I help teams find and fix sec
 - **AirOverflow and Emoolar:** applications submitted 23 Dec 2026
 
 ## Focus areas
-- SOC alert triage, log analysis and incident reporting (Splunk SIEM, MITRE ATT&CK)
+- SOC alert triage, log analysis basics and incident reporting (TryHackMe SOC labs)
 - Authorized website penetration testing and vulnerability assessment (OWASP Top 10, Burp Suite)
 - Web application security review and responsible disclosure reports
 - Threat detection, phishing analysis and security documentation
 - Cybersecurity awareness content in English and Urdu
 
 ## Tools
-Splunk, Burp Suite, Nmap, Wireshark, Linux, MITRE ATT&CK, OWASP
+Linux, Python, Nmap, Burp Suite (PortSwigger labs), TryHackMe SOC labs, log analysis basics, OWASP
 
 ## Ethics
 I test only systems I own or have written authorization to test.
 
 ## Contact
-- LinkedIn: https://www.linkedin.com/in/arbaz-ahmed-naveed-533699381
+- LinkedIn: https://www.linkedin.com/in/cybersafetywitharbaz
 - Email: arbazchuahan@gmail.com
 - WhatsApp: +92 300 3880752
 - Karachi, Pakistan
