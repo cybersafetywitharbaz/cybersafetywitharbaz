@@ -36,7 +36,7 @@ Linux, Python, Nmap, Burp Suite (PortSwigger labs), TryHackMe SOC labs, log anal
 I test only systems I own or have written authorization to test.
 
 ## Contact
-- LinkedIn: https://www.linkedin.com/in/arbaz-ahmed-naveed-533699381
+- LinkedIn: https://www.linkedin.com/in/cybersafetywitharbaz/
 - Email: arbazchuahan@gmail.com
 - WhatsApp: +92 300 3880752
 - Karachi, Pakistan
